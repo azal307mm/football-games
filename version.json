@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "10.3",
-  "apkUrl": "https://raw.githubusercontent.com/azal307mm/football-games/main/Football-Games-10.3.apk",
-  "notesAr": "اللغة الإنجليزية كاملة، تحديث مباشر داخل اللعبة، وخانة ما الجديد بعد كل تحديث.",
-  "notesEn": "Full English language, in-app updates, and a What's New box after every update."
+  "versionCode": 14,
+  "versionName": "10.4",
+  "apkUrl": "https://raw.githubusercontent.com/azal307mm/football-games/main/Football-Games-10.4.apk",
+  "notesAr": "شريط اليوم والتاريخ والوقت أعلى الصفحة الرئيسية، وتاريخ إنتاج ثابت (28 ديسمبر 2026) مع سطر تاريخ آخر تحديث يتغير مع كل إصدار.",
+  "notesEn": "A day, date and time bar at the top of the home page, and a fixed production date (28 December 2026) plus a last-updated line that changes with every release."
 }
