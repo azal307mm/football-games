@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "10.5",
-  "apkUrl": "https://raw.githubusercontent.com/azal307mm/football-games/main/Football-Games-10.5.apk",
-  "notesAr": "تسريع تبديل اللغة بين العربي والإنجليزي ليصير فوريًا بدون تعليق.",
-  "notesEn": "Faster Arabic/English language switching — now instant, with no freezing."
+  "versionCode": 16,
+  "versionName": "10.6",
+  "apkUrl": "https://raw.githubusercontent.com/azal307mm/football-games/main/Football-Games-10.6.apk",
+  "notesAr": "شعار MORVAK Studios الجديد منوّرًا في الانترو مكان القمر، وتحديث صفحة تواصل معنا بالشعار والاسم والبريد الجديد، وأيقونة جديدة للتطبيق بصورة الكرة، وتنبيه تلقائي إذا نزل تحديث جديد مع علامة حمرا على الإعدادات.",
+  "notesEn": "The new MORVAK Studios logo now glows in the intro instead of the moon, Contact us has the new logo, name and email, the app has a new ball icon, and you'll get an automatic alert with a red badge on Settings when a new update arrives."
 }
